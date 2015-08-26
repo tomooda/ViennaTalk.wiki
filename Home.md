@@ -7,6 +7,11 @@ By installing ViennaTalk, the following menu will be available.
 Table of Major Components of ViennaTalk
 
 * [VDMBrowser](VDMBrowser)
-
+* VDMPad
+* VDMC
 * Lively Walk-Through
-
+* ViennaEngine
+   - ViennaVDMJ
+   - ViennaServer
+   - ViennaClient
+   - ViennaBankEngine
