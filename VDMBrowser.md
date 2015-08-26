@@ -66,6 +66,8 @@ Workspace
 The VDM Browser provides a small text editor called Workspace.
 You may bring Workspace in front by clicking the "Workspace" tab.
 
+![Workspace](https://github.com/tomooda/ViennaTalk-doc/blob/master/images/VDMBrowser-SAFER-eval.png)
+
 A workspace is dedicated to noting and evaluating VDM expressions.
 Please note that the content of the workspace will NOT be saved into files.
 If you want to keep the content of Workspace, please paste it into the specification as a comment.
