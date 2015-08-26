@@ -61,7 +61,7 @@ You can modify multiple variables at once by unselecting the field list (may als
 
 You can also evaluate a VDM expression in the value pane.
 
-Workspace
+Using Workspace
 ---
 The VDM Browser provides a small text editor called Workspace.
 You may bring Workspace in front by clicking the "Workspace" tab.
