@@ -5,7 +5,7 @@ You can open multiple VDM Browsers that works independent each other.
 
 ![Screenshot of VDMBrowser](https://github.com/tomooda/ViennaTalk-doc/blob/master/images/VDMBrowser-vanilla.png)
 
-Loading and Saving specifications
+Loading and Saving a specification
 ---
 The upper left pane is a list of modules in the specification. In the case of <em>flat</em> specification or an empty specification, <tt>DEFAULT</tt> is used as the module name for the entire specification.
 
